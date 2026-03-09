@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thư Gửi Anh</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&family=Quicksand:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- music toggle -->
+    <div id="musicToggle">🔊</div>
+
+    <!-- slides -->
+    <div class="slide active" id="slide0">
+        <h2 style="font-family:'Pacifico',cursive; font-size:2rem; text-align:center; max-width:80%;">Có một tin nhắn nhỏ dành riêng cho anh...</h2>
+        <button id="startBtn">💗 Anh bấm vào đây nhé</button>
+    </div>
+
+    <div class="slide" id="slide1">
+        <div class="typing" id="type1"></div>
+    </div>
+
+    <div class="slide" id="slide2">
+        <div class="zoom">
+            <h2 style="font-size:2rem;">Hôm nay...</h2>
+            <h3 style="margin-top:1rem;">Cho em đăng ít ca nha 🥺</h3>
+        </div>
+    </div>
+
+    <div class="slide" id="slide3">
+        <h2 style="font-size:2rem;">Anh đồng ý không nè?</h2>
+        <div>
+            <button id="okBtn">💗 OK cho em đăng</button>
+            <button id="thinkBtn">😆 Anh suy nghĩ đã</button>
+        </div>
+    </div>
+
+    <div class="slide" id="slideThank">
+        <div id="thankContent">
+            <h2>Cảm ơn anh nhiều nha ❤️</h2>
+            <p style="margin-top:1rem; font-size:1.5rem;">Anh dễ thương nhất luôn đó 💕</p>
+        </div>
+        <div class="explosion" id="explosionContainer"></div>
+    </div>
+
+    <div class="slide" id="slideNo">
+        <h2>Thôi anh bấm OK đi mà 🥺</h2>
+        <button id="okBtn2">💗 OK cho em đăng</button>
+    </div>
+
+    <!-- audio -->
+    <audio id="bgm" loop>
+        <source src="music/background.mp3" type="audio/mp3">
+        <!-- place a piano/lofi track named background.mp3 in the music folder -->
+    </audio>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
